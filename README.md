@@ -1,7 +1,7 @@
 ### 👾 Olá, eu sou o David Lucas, Seja Bem Vindo(a)!
 
- #### 🔭 Desenvolvedor Backend
- #### 🌱 Estudante de C#, Docker, AWS e Kubernetes
+ #### 🔭 Desenvolvedor Fullstack
+ #### 🌱 Estudante de Docker, AWS e Kubernetes
 
 ### ⚒️ Tecnologias e Ferramentas
 
