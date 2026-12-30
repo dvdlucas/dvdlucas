@@ -26,8 +26,8 @@ Desenvolvedor com 4 anos de experiência construindo e sustentando APIs REST e a
 </div>
 
 # 👩‍💻 Estatísticas Git
-![David Lucas GitHub stats](https://github-readme-stats.vercel.app/api?username=dvdlucas&show_icons=true&theme=dracula)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dvdlucas&show_icons=true&theme=dracula&layout=compact)
+![David Lucas GitHub stats](https://github-stats-extended.vercel.app/api?username=dvdlucas&show_icons=true&theme=dracula)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=dvdlucas&show_icons=true&theme=dracula&layout=compact)
 
 ## 📫 Contatos
 
